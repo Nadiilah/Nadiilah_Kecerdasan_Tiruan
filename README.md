@@ -1,0 +1,1 @@
+# Nadiilah_Kecerdasan_Tiruan
